@@ -1,6 +1,6 @@
 Welcome to the icp-8 wiki!
 
-![lele](https://github.com/Saikumar5679/icp-8/blob/master/Docmentation/icp8_1.JPG)
+Create an application using client-server model from MEAN stack framework:
 
 ![](https://github.com/Saikumar5679/icp-8/blob/master/Docmentation/Capture.JPG)
 
